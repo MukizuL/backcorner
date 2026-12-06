@@ -24,7 +24,7 @@ func main() {
 
 	logger := slog.New(slog.NewJSONHandler(os.Stdout, nil))
 
-	cfg, err := env.ParseAs[*Config]()
+	cfg, err := env.ParseAs[Config]()
 	if err != nil {
 		logger.Error("error parsing config", "error", err)
 		os.Exit(1)
